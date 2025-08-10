@@ -1,0 +1,6 @@
+@BedbankApi_HostAddress = http://localhost:5264
+
+GET {{BedbankApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
